@@ -6,7 +6,11 @@ on:
       branch:
         description: '编译github.zerotier/ZeroTierOne分支或版本号，默认主分支main'
         required: true
+        type: choice
         default: 'main'
+        options:
+          - dev
+          - main
       ztpath:
         description: '自定义密钥路径（官方默认：  /var/lib/zerotier-one）'
         required: false
