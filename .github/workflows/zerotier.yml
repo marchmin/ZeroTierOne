@@ -35,7 +35,7 @@ jobs:
       
  build:
     needs: check
-    if: ${{ needs.check.outputs.ver != needs.check.outputs.cver }}
+    #if: ${{ needs.check.outputs.ver != needs.check.outputs.cver }}
     strategy:
       fail-fast: false
       matrix:
