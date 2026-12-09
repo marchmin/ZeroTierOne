@@ -112,7 +112,7 @@ jobs:
           
           if [[ $TARGET == mipsel ]] ; then
             echo -e "\n\033[42;31;5;1m 修改mipsel架构密钥存储路径 \n\033[0m"
-            sed -i 's|/var/lib/zerotier-one|/etc/storage/zerotier-one|g' ./osdep/OSUtils.cpp
+            sed -i 's|/var/lib/zerotier-one|/etc/mnt/zerotier-one|g' ./osdep/OSUtils.cpp
           fi
           
           if [[ $TARGET == mipsel-opt ]] ; then
